@@ -15,10 +15,10 @@ People considering being mentors or proposing projects should read the Guideline
 - Internship runs from **May 25th to August 25th, 2015**
 
 # Getting Started
-Visit the Outreachy website for information on how to apply [Outreachy].  
+Visit the Outreachy website for information on how to apply [Outreachy](https://www.gnome.org/outreachy/).  
 The main places that HOT discuss things are on our mailing list and IRC:
-- Subscribe to our [Mailing List] here.
-- Connect to [OpenStreetMap IRC] and select #hot, or irc.oftc.net #hot.
+- Subscribe to our [Mailing List](https://lists.openstreetmap.org) here.
+- Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and select #hot, or irc.oftc.net #hot.
 
 # Selected Project Ideas 
 HOT is applying for for the Outreachy Program and this page contains a list of finalized ideas that have have been selected for the current program. Please propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
