@@ -6,7 +6,7 @@ From the Outreachy website: "The program aims to help people from groups underre
 
 The upcoming round of internships is open to women (cis and trans), trans men and genderqueer people, and all participants of the Ascend Project regardless of gender. There are plans to expand the program to more participants from underrepresented backgrounds in the future.
 
-People considering being mentors or proposing projects should read the Guidelines for Mentors section of the Outreacy Program website.
+People considering being mentors or proposing projects should read the Guidelines for Mentors section of the Outreachy Program website.
 
 # Important Dates
 
