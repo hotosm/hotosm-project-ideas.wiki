@@ -1,4 +1,4 @@
-Welcome to the HOT-Project-Ideas wiki!
+Welcome to the HOT Project Ideas wiki!
 
 See the links in the sidebar for current ongoing programs.
 
