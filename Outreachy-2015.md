@@ -1,10 +1,19 @@
 # Outreachy 2015
 
-The Humanitarian OpenStreetMap Team (HOT) coordinates the creation, production and distribution of free mapping resources to support humanitarian relief efforts around the world. HOT aims to apply the principles and activities of open source and open data sharing to humanitarian response and economic development, as well as support the growth of the OpenStreetMap (OSM) project.
+This year the Humanitarian OpenStreetMap Team is recruiting an intern for the Outreachy program (formally known as the FOSS Outreach Program for Women OPW) in partnership with, and generous support from Mapzen. This is part of HOT's larger goal to foster further diversity in its community and organization.  
+From the Outreachy website: "The program aims to help people from groups underrepresented in free and open source software get involved. We provide a supportive community for beginning to contribute any time throughout the year and offer focused internship opportunities twice a year with a number of free software organizations.  
+The upcoming round of internships is open to women (cis and trans), trans men and genderqueer people, and all participants of the Ascend Project regardless of gender. There are plans to expand the program to more participants from underrepresented backgrounds in the future.  
+People considering being mentors or proposing projects should read the Guidelines for Mentors section of the Outreacy Program website.
 
+# Important Dates
+
+- Free and open source software organizations offering internships announced: **February 15th, 2015**
+- Deadline for Applying is **March 24th, 2015**
+- Internship runs from **May 25th to August 25th, 2015**
+
+# Selected Project Ideas 
 HOT is applying for for the Outreachy Program and this page contains a list of finalized ideas that have have been selected for the current program. Please propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
-
-# Selected Project Ideas  
+ 
 _The selected project ideas will be listed below_
 
 ## Title 1  
