@@ -19,10 +19,10 @@ People considering being mentors or proposing projects should read the [Informat
 Visit the Outreachy website for information on how to apply [Outreachy](https://www.gnome.org/outreachy/).  
 The main places that HOT discuss things are on our mailing list and IRC:
 - Subscribe to our [Mailing List](https://lists.openstreetmap.org) here.
-- Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and select #hot, or irc.oftc.net #hot.
+- Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and select #hot.
 
 # Selected Project Ideas 
-HOT is applying for for the Outreachy Program and this page contains a list of finalized ideas that have have been selected for the current program. Please propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
+HOT is applying for the Outreachy Program and this page contains a list of finalized ideas that have have been selected for the current program. Please propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
  
 _The selected project ideas will be listed below_
 
