@@ -10,9 +10,10 @@ People considering being mentors or proposing projects should read the [Informat
 
 # Important Dates
 
-- Free and open source software organizations offering internships announced: **February 15th, 2015**
-- Deadline for Applying is **March 24th, 2015**
-- Internship runs from **May 25th to August 25th, 2015**
+- Free and open source software organizations offering internships announced: **February 17th, 2015**
+- Application system opens: **March 3rd, 2015**
+- Deadline for Applying: **March 24th, 2015**
+- Internship runs from: **May 25th to August 25th, 2015**
 
 # Getting Started
 Visit the Outreachy website for information on how to apply [Outreachy](https://www.gnome.org/outreachy/).  
