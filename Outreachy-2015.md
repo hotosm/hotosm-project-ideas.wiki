@@ -11,7 +11,7 @@ People considering being mentors or proposing projects should read the [Informat
 # Important Dates
 
 - [Participating organizations] (https://wiki.gnome.org/Outreachy/2015/MayAugust#Participating_Organizations) announced: **February 17th, 2015**
-- Applicants [get in touch] (mhairi.ohara@hotosm.org) and make contribution to at least one project: **February 17th to March 24th, 2015**
+- Applicants get in touch and make contribution to at least one project: **February 17th to March 24th, 2015**
 - [Application] (https://wiki.gnome.org/Outreachy#Application_Process) system opens: **March 3rd, 2015**
 - [Application] (https://wiki.gnome.org/Outreachy#Submit_an_Application) deadline (19.00 UTC): **March 24th, 2015**
 - [Accepted candidates] (https://wiki.gnome.org/Outreachy/2015/MayAugust#Accepted_Participants) announced: **April 27th, 2015**
