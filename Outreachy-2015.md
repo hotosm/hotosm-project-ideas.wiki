@@ -10,9 +10,11 @@ People considering being mentors or proposing projects should read the [Informat
 
 # Important Dates
 
-- Free and open source software organizations offering internships announced: **February 17th, 2015**
+- Participating organizations announced: **February 17th, 2015**
+- Applicants get in touch and make contribution to at least one project: **February 17th to March 24th, 2015**
 - Application system opens: **March 3rd, 2015**
-- Deadline for applying: **March 24th, 2015**
+- Application deadline (19.00 UTC): **March 24th, 2015**
+- Accepted candidates announced: **April 27th, 2015**
 - Internship runs from: **May 25th to August 25th, 2015**
 
 # Getting Started
