@@ -32,7 +32,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Summary:** The HOT Exports home page provides some help information on how to get started, but new users could really benefit and get mapping a lot quicker if there was more detailed information, that is clear, direct and extremely easy to follow step by step.      
 
-**Skills Required:** Attention to detail, organised, good written English, basic knowledge of Export Tool and ability to communicate with open source community     
+**Skills Required:** **Skills Required:** Attention to detail, organised, good written English, basic knowledge of Export Tool ability to communicate with open source community, JQueryJavascript library, HTML.
 
 **Possible Mentors:** Mhairi O'Hara (@mataharimhairi)
 
