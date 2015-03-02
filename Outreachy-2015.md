@@ -1,6 +1,6 @@
 # Outreachy 2015
 
-This year the Humanitarian OpenStreetMap Team is recruiting an intern for the Outreachy program (formally known as the FOSS Outreach Program for Women OPW) in partnership with, and generous support from Mapzen. This is part of HOT's larger goal to foster further diversity in its community and organization.
+This year the Humanitarian OpenStreetMap Team is recruiting an intern for the [Outreachy] (https://www.gnome.org/outreachy/) program (formally known as the FOSS Outreach Program for Women OPW) in partnership with, and generous support from Mapzen. This is part of HOT's larger goal to foster further diversity in its community and organization.
 
 From the Outreachy website: "The program aims to help people from groups underrepresented in free and open source software get involved. We provide a supportive community for beginning to contribute any time throughout the year and offer focused internship opportunities twice a year with a number of free software organizations."
 
