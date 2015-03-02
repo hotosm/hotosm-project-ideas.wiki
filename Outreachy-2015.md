@@ -28,11 +28,17 @@ HOT is applying for the Outreachy Program and this page contains a list of final
  
 _The selected project ideas will be listed below_
 
-## Title 1  
-**Proposed by:** Name, Last Name   
-**Summary:** A detailed description of the proposed idea    
-**Skills Required:** list of required skills  
-**Possible Mentors:** Name, Last Name
+## Improve help documentation of HOT Export Tool features on Homepage
+
+**Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/1))     
+
+**Summary:** The HOT Exports home page provides some help information on how to get started, but new users could really benefit and get mapping a lot quicker if there was more detailed information, that is clear, direct and extremely easy to follow step by step.      
+
+**Skills Required:** Attention to detail, organised, and good written English    
+
+**Possible Mentors:** Mhairi O'Hara  (@mataharimhairi)
+
+**Notes:** [HOT Exports Homepage](http://export.hotosm.org/en) 
 
 ## Title 2  
 **Proposed by:** Name, Last Name   
