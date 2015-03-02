@@ -40,7 +40,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 ## Usability Testing for the HOT Tasking Manager User Interface (UI)  
 
-**Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/1))     
+**Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/2))     
 
 **Summary:** Enhancements are currently being made to the Tasking Manager interface. Once these changes are made, usability testing will be required to determine how easy it is to use the online tool based on the sites flow, navigation, layout, speed and content.
 
@@ -49,3 +49,29 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 **Possible Mentors:** Mhairi O'Hara (@mataharimhairi)
 
 **Notes:**  Usability testing will probably be conducted through a number of methods, including user feedback, mining statistics from the Tasking Manager, and a series of testing.    
+
+## Promote OpenAerialMap to other Communities
+
+**Proposed by:** Cristiano Giovando ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/3)) 
+      
+**Summary:** OpenAerialMap is an open source platform offering a simple way to host and provide access to aerial imagery. Its purpose within HOT is to facilitate sharing of aerial imagery after a disaster for humanitarian response mapping. The goal of this project is to promote OAM to other communities of potential users outside of HOT. This will be done by creating informational material, making presentations, demonstrating use case examples, introducing the project on public fora, mailing lists and social media. The selected intern should be familiar with open source technology, mapping and aerial imaging.      
+
+**Skills Required:** excellent writing, demonstrated ability to engage through social media, interest in drone/UAV technology, knowledge of remote sensing principles  
+
+**Possible Mentors:** Cristiano Giovando (@cgiovando)  
+
+**Notes:** more details at https://github.com/hotosm/OpenAerialMap
+
+## Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
+
+**Proposed by:** Blake Girardot ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/5))  
+  
+**Summary:** The goal of this project is to create and deploy 3 self-paced, short courses focused on learning to map 3 specific OSM features correctly according to HOT guidelines. The courses will consist of video and text content, with student evaluation modules and will award OpenBadges for each specific skill learned at the completion of a course. The Moodle Online Learning Management System will be used to present the courses. 
+     
+**Skills Required:**  Technical writing, graphic design, online course design and tools, OSM mapping, basic video editing.      
+
+**Possible Mentors:** Blake Girardot (@bgirardot)  
+
+**Notes:**  Moodle is a free, online Learning Management system enabling educators to create their own private website filled with dynamic courses that extend learning, any time, anywhere.
+
+These courses are not intended to be very basic how to map courses, they will be targeted at mappers with some experience mapping. Their goal is to make sure mappers know exactly how to map, tag and validate challenging or vital map features, not teach basic mapping. Course outlines and design should be completed before the project begins by the mentors in consultation with the Training, Community and Activation WGs. The editor of choice for these courses is JOSM. A person very experienced with Moodle could, time permitting, help us to customize our Moodle installation as well.
