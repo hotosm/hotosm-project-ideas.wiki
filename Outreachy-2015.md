@@ -32,7 +32,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Summary:** The HOT Exports home page provides some help information on how to get started, but new users could really benefit and get mapping a lot quicker if there was more detailed information, that is clear, direct and extremely easy to follow step by step.      
 
-**Skills Required:** Attention to detail, organised, and good written English    
+**Skills Required:** Attention to detail, organised, good written English    
 
 **Possible Mentors:** Mhairi O'Hara (@mataharimhairi)
 
@@ -60,7 +60,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Possible Mentors:** Cristiano Giovando (@cgiovando)  
 
-**Notes:** more details at https://github.com/hotosm/OpenAerialMap
+**Notes:** More details at https://github.com/hotosm/OpenAerialMap
 
 ## Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
 
@@ -72,6 +72,6 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Possible Mentors:** Blake Girardot (@bgirardot)  
 
-**Notes:**  Moodle is a free, online Learning Management system enabling educators to create their own private website filled with dynamic courses that extend learning, any time, anywhere.
+**Notes:**  [Moodle] (https://moodle.org/) is a free, online Learning Management system enabling educators to create their own private website filled with dynamic courses that extend learning, any time, anywhere.
 
 These courses are not intended to be very basic how to map courses, they will be targeted at mappers with some experience mapping. Their goal is to make sure mappers know exactly how to map, tag and validate challenging or vital map features, not teach basic mapping. Course outlines and design should be completed before the project begins by the mentors in consultation with the Training, Community and Activation WGs. The editor of choice for these courses is JOSM. A person very experienced with Moodle could, time permitting, help us to customize our Moodle installation as well.
