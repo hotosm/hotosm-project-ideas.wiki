@@ -75,3 +75,77 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 **Notes:**  [Moodle] (https://moodle.org/) is a free, online Learning Management system enabling educators to create their own private website filled with dynamic courses that extend learning, any time, anywhere.
 
 These courses are not intended to be very basic how to map courses, they will be targeted at mappers with some experience mapping. Their goal is to make sure mappers know exactly how to map, tag and validate challenging or vital map features, not teach basic mapping. Course outlines and design should be completed before the project begins by the mentors in consultation with the Training, Community and Activation WGs. The editor of choice for these courses is JOSM. A person very experienced with Moodle could, time permitting, help us to customize our Moodle installation as well.
+
+## Improve LearnOSM Content and Organization
+
+**Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/12))
+
+**Summary:** 
+* Review content and improve organisation on the website (guides, sections).
+* Mark outdated content (vs. software and other projects upgrades)
+* Compare current content (website) with previous content (googledocs)
+* Identify gaps (missing content and sections, available as googledocs or not written yet)
+* Review and propose hierarchy/organisation for logical progress between and within chapters
+* Identify links or labels to be improved
+* Propose design for front page
+* Build a roadmap for corrective actions
+
+**Skills Required:** Documentation writing, knowledge of OSM basic mapping and HOT activities desirable, web design
+
+**Possible Mentors:** Nick Allen (@Nick-Tallguy)
+
+**Notes:** 
+https://github.com/hotosm/learnosm/issues/110
+https://github.com/hotosm/learnosm/issues/322
+https://github.com/hotosm/learnosm/issues/138
+https://github.com/hotosm/learnosm/issues/310#issuecomment-72128768
+https://github.com/hotosm/learnosm/issues/316
+
+## Define and Implement a Translation Workflow for LearnOSM 
+
+**Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/13))
+
+**Summary:** 
+* Improve translation, easiness to contribute, delivered quality
+* Refine, define and document translation workflow (online/offline, GitHub/Transifex/OmegaT, crowd-sourcing/collaborative)
+* Possibilities for using non-technical tools
+* Study feasibility of *Translation memory* "shared glossary" with other HOT/OSM projects
+
+**Skills Required:** Computer-aided translation [CAT], documentation writing, basic knowledge of crowd-sourcing and open projects
+
+**Possible Mentors:** @althio
+
+**Notes:** 
+https://github.com/hotosm/learnosm/issues/3
+https://github.com/hotosm/learnosm/issues/138
+https://github.com/hotosm/learnosm/blob/gh-pages/CONTRIBUTING.md
+https://github.com/hotosm/learnosm/commit/9c6a849827180fc9d94d37dbf2e87e322e0fb0a3
+https://lists.openstreetmap.org/pipermail/hot/2015-January/007228.html
+
+## Define Guidelines and Workflow for Images in LearnOSM
+
+**Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/14))
+
+**Summary:** Images are now a big task in LearnOSM. They are very important for tutorials and guides. They take up a lot of memory space. Sometimes they need to be localised, sometimes they don't. Some of them are outdated or not used anymore but still in the repository folder.
+
+Some actions for this project:
+
+* define a workflow to create and add images -- taking into account easiness of method, site structure, localisation/translation and any other considerations
+* look into possibilities to optimise images size and loading (eg. thumbnails, click to full-size, crop/zoom…)
+* define method to organise repository, folders and file names
+* document guidelines to create, add and organise images -- for current repository clean-up and future contributions
+
+**Skills Required:** Documentation writing, graphics software, web design, attention to details
+
+**Possible Mentors:** Nick Allen (@Nick-Tallguy)
+
+**Notes:** 
+https://github.com/hotosm/learnosm/wiki/Images-guidelines-beta
+https://github.com/hotosm/learnosm/issues/94
+https://github.com/hotosm/learnosm/issues/113
+https://github.com/hotosm/learnosm/issues/118
+https://github.com/hotosm/learnosm/issues/20
+https://github.com/hotosm/learnosm/issues/10#issuecomment-12787451
+https://github.com/hotosm/learnosm/pull/95#issue-13976302
+https://github.com/hotosm/learnosm/issues/306#issuecomment-71317600
+
