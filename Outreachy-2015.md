@@ -30,13 +30,13 @@ The main places that HOT discuss things are on our mailing list and IRC:
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
-If you are a potential participant and have selected a project idea, please get in touch by e-mailing mhairi.ohara@hotosm.org or leave a comment on the associated issue page, which every project idea listed below provides a "link to proposal" for.
+If you are a potential participant and have selected a project idea, please get in touch by e-mailing mhairi.ohara@hotosm.org or leave a comment on the associated issue page, which every project idea listed below provides a (link to proposal) for.
 
 ### Improve help documentation of HOT Export Tool features on Homepage
 
-**Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/1))     
-**Summary:** The HOT Exports home page provides some help information on how to get started, but new users could really benefit and get mapping a lot quicker if there was more detailed information, that is clear, direct and extremely easy to follow step by step.      
-**Skills Required:** **Skills Required:** Attention to detail, organised, good written English, basic knowledge of Export Tool ability to communicate with open source community, JQueryJavascript library, HTML.
+**Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/1))
+**Summary:** The HOT Exports home page provides some help information on how to get started, but new users could really benefit and get mapping a lot quicker if there was more detailed information, that is clear, direct and extremely easy to follow step by step.
+**Skills Required:** Attention to detail, organised, good written English, basic knowledge of Export Tool ability to communicate with open source community, JQueryJavascript library, HTML.
 **Possible Mentors:** Mhairi O'Hara (@mataharimhairi)
 **Notes:** The [HOT Exports Homepage](http://export.hotosm.org/en) would benefit from updating the 'How to Get Started' section, perhaps linking to a more detailed page for those that need more assistance. Something along the lines of what has been done for the [Visual Tag Chooser help page](http://visualtags.hotosm.org/), which is listed on the Homepage at the bottom under the Expert Functions. This help page contains screen shoots of the steps, which is always helpful to a new comer to the tool. The help pages for the rest of the Expert Functions on the Homepage ---> Preset Files, Tag Transform SQL Files, Translation Files, and New Upload will also have to be addressed.
 
