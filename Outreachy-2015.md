@@ -25,7 +25,7 @@ OpenStreetMap is also [participating] (https://www.google-melange.com/gsoc/org2/
 Visit the Outreachy website for information on how to apply [Outreachy](https://www.gnome.org/outreachy/).  
 The main places that HOT discuss things are on our mailing list and IRC:
 - Subscribe to our [Mailing List](https://lists.openstreetmap.org) here.
-- Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and select #hot.
+- Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and** select #hot from the popdown menu**.
 
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
