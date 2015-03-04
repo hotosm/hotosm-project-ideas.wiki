@@ -10,7 +10,7 @@ People considering being mentors or proposing projects should read the [Informat
 
 ### Google Summer of Code
 
-OpenStreetMap is also [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are students and coders to also [apply] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015) for Google Summer of Code. Student applications open on 16th March, and you can apply for both programs with the same project proposal. The program administrators will coordinate the selection process to ensure that we accept the top applicants through one of the programs.
+OpenStreetMap is also [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are students and coders to also [apply] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015) for Google Summer of Code as well. Student applications open on 16th March, and you can apply for both programs with the same project proposal. The program administrators will coordinate the selection process to ensure that we accept the top applicants through one of the programs.
 
 # Important Dates
 
