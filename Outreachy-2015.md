@@ -30,7 +30,7 @@ The main places that HOT discuss things are on our mailing list and IRC:
 # Selected Project Ideas 
 HOT is applying for the Outreachy Program and this page contains a list of finalized ideas that have have been selected for the current program. Please propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
-## Improve help documentation of HOT Export Tool features on Homepage
+### Improve help documentation of HOT Export Tool features on Homepage
 
 **Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/1))     
 
@@ -42,7 +42,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Notes:** The [HOT Exports Homepage](http://export.hotosm.org/en) would benefit from updating the 'How to Get Started' section, perhaps linking to a more detailed page for those that need more assistance. Something along the lines of what has been done for the [Visual Tag Chooser help page](http://visualtags.hotosm.org/), which is listed on the Homepage at the bottom under the Expert Functions. This help page contains screen shoots of the steps, which is always helpful to a new comer to the tool. The help pages for the rest of the Expert Functions on the Homepage ---> Preset Files, Tag Transform SQL Files, Translation Files, and New Upload will also have to be addressed.
 
-## Usability Testing for the HOT Tasking Manager User Interface (UI)  
+### Usability Testing for the HOT Tasking Manager User Interface (UI)  
 
 **Proposed by:** Mhairi O'Hara ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/2))     
 
@@ -54,7 +54,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Notes:**  Usability testing will probably be conducted through a number of methods, including user feedback, mining statistics from the Tasking Manager, and a series of testing.    
 
-## Promote OpenAerialMap to other Communities
+### Promote OpenAerialMap to other Communities
 
 **Proposed by:** Cristiano Giovando ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/3)) 
       
@@ -66,7 +66,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 **Notes:** More details at https://github.com/hotosm/OpenAerialMap
 
-## Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
+### Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
 
 **Proposed by:** Blake Girardot ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/5))  
   
@@ -80,7 +80,7 @@ HOT is applying for the Outreachy Program and this page contains a list of final
 
 These courses are not intended to be very basic how to map courses, they will be targeted at mappers with some experience mapping. Their goal is to make sure mappers know exactly how to map, tag and validate challenging or vital map features, not teach basic mapping. Course outlines and design should be completed before the project begins by the mentors in consultation with the Training, Community and Activation WGs. The editor of choice for these courses is JOSM. A person very experienced with Moodle could, time permitting, help us to customize our Moodle installation as well.
 
-## Improve LearnOSM Content and Organization
+### Improve LearnOSM Content and Organization
 
 **Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/12))
 
@@ -105,7 +105,7 @@ https://github.com/hotosm/learnosm/issues/138
 https://github.com/hotosm/learnosm/issues/310#issuecomment-72128768
 https://github.com/hotosm/learnosm/issues/316
 
-## Define and Implement a Translation Workflow for LearnOSM 
+### Define and Implement a Translation Workflow for LearnOSM 
 
 **Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/13))
 
@@ -126,7 +126,7 @@ https://github.com/hotosm/learnosm/blob/gh-pages/CONTRIBUTING.md
 https://github.com/hotosm/learnosm/commit/9c6a849827180fc9d94d37dbf2e87e322e0fb0a3
 https://lists.openstreetmap.org/pipermail/hot/2015-January/007228.html
 
-## Define Guidelines and Workflow for Images in LearnOSM
+### Define Guidelines and Workflow for Images in LearnOSM
 
 **Proposed by:** @althio ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/14))
 
