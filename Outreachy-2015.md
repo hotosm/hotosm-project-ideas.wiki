@@ -31,7 +31,7 @@ The main places that HOT discuss things are on our mailing list and IRC:
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
-If you are a potential participant and are interested in a particular project idea, please get in touch on the associated issue page, which every project idea listed below provides a link to proposal for:
+If you want to participant and are interested in a particular project, please get in touch through the dedicated issue page, which every project idea listed below provides a link to:
 
 ### Improve help documentation of HOT Export Tool features on Homepage
 
