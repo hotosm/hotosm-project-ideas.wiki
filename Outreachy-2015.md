@@ -127,3 +127,13 @@ Some actions for this project:
 **Skills Required:** Documentation writing, graphics software, web design, attention to details
 
 **Possible Mentors:** Nick Allen (@Nick-Tallguy)
+
+### Develop a QGIS plugin for OpenAerialMap
+
+**Proposed by:** Cristiano Giovando ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/6)) 
+ 
+**Summary:** the goal of this project is to create a QGIS plugin with a graphic user interface to tile local aerial imagery dataset and upload them to OAM. The development will implement the OAM upload API commands for sending ready-tiles to the main OAM server or a specific node. The QGIS plugin could also consume OAM-C API and facilitate search/browse/get imagery for an area, or download unprocessed imagery data, basically a desktop tool for OAM.  
+
+**Skills Required:** Python, QT     
+
+**Possible Mentors:** Dražen Odobašić (@dodobas),  Cristiano Giovando (@cgiovando)
