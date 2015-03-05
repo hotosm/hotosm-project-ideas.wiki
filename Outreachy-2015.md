@@ -26,13 +26,12 @@ Visit the Outreachy website for information on how to apply [Outreachy](https://
 The main places that HOT discuss things are on our mailing list and IRC:
 - Subscribe to our [Mailing List](https://lists.openstreetmap.org) here.
 - Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and **select #HOT from the popdown menu**.
+- Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list.
 
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
-If you are a potential participant and have selected a project idea, please get in touch by e-mailing mhairi.ohara@hotosm.org or leave a comment on the associated issue page, which every project idea listed below provides a (link to proposal) for.
-
-Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list.
+If you are a potential participant and are interested in a particular project idea, please get in touch on the associated issue page, which every project idea listed below provides a link to proposal for:
 
 ### Improve help documentation of HOT Export Tool features on Homepage
 
