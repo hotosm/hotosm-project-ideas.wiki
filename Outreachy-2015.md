@@ -10,7 +10,7 @@ People considering being mentors or proposing projects should read the [Informat
 
 ### Google Summer of Code
 
-OpenStreetMap is also [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are students and coders to [review the OSM projects](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2015/Project_Ideas) and consider [applying for an OSM Google Summer of Code project] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015). Student applications open on 16th March, and you can apply for both programs, but can only be selected for one. Most of the Outreachy projects can not be GSoC projects, but some of the projects listed as GSoC could be considered as Outreachy projects if you are not eligible for GSoC. Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list. The program administrators will coordinate the process to ensure that we accept the top applicants for an appropriate project in the appropriate program.
+OpenStreetMap separately is [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are both students and coders to [review the OSM projects](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2015/Project_Ideas) and consider [applying for an OSM Google Summer of Code project] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015). Student applications open on 16th March, and you can apply for both programs, but can only be selected for one. Most Outreachy projects do not qualify as GSoC projects, but some of the projects listed as GSoC could be considered as Outreachy projects if you are not eligible for GSoC.
 
 # Important Dates
 
@@ -31,6 +31,8 @@ The main places that HOT discuss things are on our mailing list and IRC:
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
 If you are a potential participant and have selected a project idea, please get in touch by e-mailing mhairi.ohara@hotosm.org or leave a comment on the associated issue page, which every project idea listed below provides a (link to proposal) for.
+
+Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list.
 
 ### Improve help documentation of HOT Export Tool features on Homepage
 
