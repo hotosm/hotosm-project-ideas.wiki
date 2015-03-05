@@ -10,7 +10,7 @@ People considering being mentors or proposing projects should read the [Informat
 
 ### Google Summer of Code
 
-OpenStreetMap separately is [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are both students and coders to [review the OSM projects](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2015/Project_Ideas) and consider [applying for an OSM Google Summer of Code project] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015). Student applications open on 16th March, and you can apply for both programs, but can only be selected for one. Most Outreachy projects do not qualify as GSoC projects, but some of the projects listed as GSoC could be considered as Outreachy projects if you are not eligible for GSoC.
+OpenStreetMap separately is [participating] (https://www.google-melange.com/gsoc/org2/google/gsoc2015/openstreetmap) in Google Summer of Code. We ask all Outreachy applicants who are both students and coders to [review the OSM projects](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2015/Project_Ideas) and consider [applying for an OSM Google Summer of Code project] (https://www.google-melange.com/gsoc/homepage/google/gsoc2015). Student applications open on 16th March, and you can apply for both programs, but can only be selected for one. Most Outreachy projects do not qualify as GSoC projects, but some of the HOT GitHub projects listed as GSoC could be considered as HOT Outreachy projects if you are not eligible for or interested in the OSM GSoC projects.
 
 # Important Dates
 
