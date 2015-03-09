@@ -1,0 +1,66 @@
+
+
+
+This project was originally proposed and is also discussed here: [https://github.com/hotosm/HOT-Project-Ideas/issues/13 Define and Implement a Translation Workflow for LearnOSM].
+
+== Find more information ==
+* About the internship and subject
+** [https://www.gnome.org/outreachy/ Outreachy]
+** [http://learnosm.org/en/ LearnOSM website]
+
+* About the organisation
+** OpenStreetMap - [http://wiki.openstreetmap.org/ OSM wiki] and [http://www.openstreetmap.org/ OSM website]
+** Humanitarian OpenStreetMap Team - [http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team HOT wiki] and [http://hotosm.org/ HOT website]
+** [https://github.com/hotosm/learnosm LearnOSM repository at Github]
+
+
+== How to start ==
+
+Tackle the following assignments and send your deliverables to [learnosm@hotosm.org].
+
+=== Assignment #1 ===
+
+==== Objective ====
+* Understand the structure and process
+* Assess existing documentation
+
+==== Work ====
+* Start from [http://learnosm.org/en/ LearnOSM website].
+* Write down the process as you proceed
+** Find the instructions to help translate the site.
+** Try to contribute an actual sample (a short fake or real translation for a part of a page).
+
+
+==== Deliverables ====
+# Deliverable: contact
+#* How many ways did you find to contact or exchange with the LearnOSM team?
+# Deliverable: analysis
+#* Provide your notes on the process for translating and submitting
+#* Compare the existing documentation and actual process
+#* Report the difficulties you encountered, unclear instructions, missing documentation.
+# Deliverable: contributed page
+#* This can be fake or real, not an entire page but only a sample. Just the fact that you submit ''something'' shows an achievement.
+#* Extra: your contribution is actually useful to the website.
+
+
+=== Assignment #2 ===
+
+==== Objective ====
+Review the current state and gather the ideas.
+
+==== Work ====
+Read the issues, threads, documents referenced in the notes of the project
+* https://github.com/hotosm/learnosm/issues/3
+* https://github.com/hotosm/learnosm/issues/138
+* https://github.com/hotosm/learnosm/blob/gh-pages/CONTRIBUTING.md
+* https://github.com/hotosm/learnosm/commit/9c6a849827180fc9d94d37dbf2e87e322e0fb0a3
+* https://lists.openstreetmap.org/pipermail/hot/2015-January/007228.html
+* http://gis.19327.n5.nabble.com/Fwd-Re-LearnOSM-updates-td5831519.html
+
+==== Deliverables ====
+
+# Deliverable: analysis
+#* For each reference, provide a very short summary to underline the important content, relevant to the scope of the current project
+#* Extra: find other references!
+# Deliverable: synthesis
+#* Using your summary from the first deliverable as a starting point, propose your own classification of the outstanding issues and ideas, for instance by topic, priority, requirements, and/or any other criteria you choose.
