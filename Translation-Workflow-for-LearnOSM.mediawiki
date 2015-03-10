@@ -16,7 +16,7 @@ This project was originally proposed and is also discussed here: [https://github
 
 == How to start ==
 
-Tackle the following assignments and send your deliverables to [learnosm@hotosm.org].
+Tackle the following assignments and send your deliverables to [learnosm@hotosm.org] and [mentors-outreachy@hotosm.org].
 
 === Assignment #1 ===
 
