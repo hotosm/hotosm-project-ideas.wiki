@@ -28,6 +28,16 @@ The main places that HOT discuss things are on our mailing list and IRC:
 - Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and **select #HOT from the popdown menu**.
 - Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list.
 
+As the interest from candidates is coming in, we are getting requests for how they can start to contribute to their selected projects listed below. We have now compiled a list of items that we would like the candidates to e-mail (which will be listed on the GitHub issue) to the project mentor, along with and most importantly a completed task that is to be a small contribution to the project: 
+
+Provide participant with a short task related to the project 
+* A short paragraph explaining why you are applying and what involvement, if you have had any, in open source projects. 
+* A simple resume showing previous activities and experience. And please feel free to include work that are not necessarily open source related. 
+* A draft outlining a proposed time schedule of your availability for the project, incorporating the expected 40 hrs per week from the 25th May to the 25th August.
+* The completed task that was set out by the project mentor.
+
+The details of the tasks can be found on the respective GitHub project issue. Please remember that you may and are encouraged to ask for help from the project mentor while completing the task. Everyone has moments when they get stuck, and it is better to work through it together and see what can be accomplished. 
+
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
 
