@@ -30,7 +30,6 @@ The main places that HOT discuss things are on our mailing list and IRC:
 
 As the interest from candidates is coming in, we are getting requests for how they can start to contribute to their selected projects listed below. We have now compiled a list of items that we would like the candidates to e-mail (which will be listed on the GitHub issue) to the project mentor, along with and most importantly a completed task that is to be a small contribution to the project: 
 
-Provide participant with a short task related to the project 
 * A short paragraph explaining why you are applying and what involvement, if you have had any, in open source projects. 
 * A simple resume showing previous activities and experience. And please feel free to include work that are not necessarily open source related. 
 * A draft outlining a proposed time schedule of your availability for the project, incorporating the expected 40 hrs per week from the 25th May to the 25th August.
