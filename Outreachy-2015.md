@@ -26,7 +26,7 @@ Visit the Outreachy website for information on how to apply [Outreachy](https://
 The main places that HOT discuss things are on our mailing list and IRC:
 - Subscribe to our [Mailing List](https://lists.openstreetmap.org) here.
 - Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and **select #HOT from the popdown menu**.
-- Please ask on the [project issue in GitHub](https://github.com/hotosm/HOT-Project-Ideas/issues) if you have an interest in a specific project we list.
+- Voice your interest, ask questions and read information on specific projects through the dedicated [GitHub issue] (https://github.com/hotosm/HOT-Project-Ideas/issues)
 
 As the interest from candidates is coming in, we are getting requests for how they can start to contribute to their selected projects listed below. We have now compiled a list of items that we would like the candidates to e-mail to the project mentors at mentors-outreachy@hotosm.org, along with and most importantly a completed task that is to be a small contribution to the project: 
 
