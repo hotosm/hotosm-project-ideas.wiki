@@ -21,10 +21,10 @@ Having familiarised yourself with the [Tasking Manager] (http://tasks.hotosm.org
 
 The questionnaire is aimed at its users to find out how easy they feel the site UI is to use. Whether or not the layout is user friendly, it flows and is easy to navigate. Are any aspects of the site confusing? Do tasks fail, and the user has to repeatedly select the same thing over again.
 
-Using your experience from completing a task or two from the Tasking Manager, create a simple questionnaire addressing some key aspects, while keeping in mind the following points of site usability:
+Using your experience from completing a task or two from the Tasking Manager, and perhaps going over the OSM Tasking Manager [Wiki] (http://wiki.openstreetmap.org/wiki/OSM_Tasking_Manager), create a simple questionnaire addressing some key aspects, while keeping in mind the following points of site usability:
 
 * Learnability: How easy is it for users to accomplish basic tasks the first time they encounter the design?
 * Efficiency: How fast can experienced users accomplish tasks?
 * Memorability: When users return to the design after a period of not using it, does the user remember enough to use it effectively the next time, or does the user have to start over again learning everything?
 * Errors: How many errors do users make, how severe are these errors and how easily can they recover from the errors?
-*Satisfaction: How much does the user like using the system?
+* Satisfaction: How much does the user like using the system?
