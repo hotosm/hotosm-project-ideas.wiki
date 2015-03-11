@@ -1,0 +1,52 @@
+This project was originally proposed and is also discussed here: [https://github.com/hotosm/HOT-Project-Ideas/issues/12 Improve LearnOSM Content and Organization].
+
+== Find more information ==
+* About the internship and subject
+** [https://www.gnome.org/outreachy/ Outreachy]
+** [http://learnosm.org/en/ LearnOSM website]
+
+* About the organisation
+** OpenStreetMap - [http://wiki.openstreetmap.org/ OSM wiki] and [http://www.openstreetmap.org/ OSM website]
+** Humanitarian OpenStreetMap Team - [http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team HOT wiki] and [http://hotosm.org/ HOT website]
+** [https://github.com/hotosm/learnosm LearnOSM repository at Github]
+
+
+== How to start ==
+
+Tackle the following assignments and send your deliverables to [learnosm@hotosm.org] and [apply-outreachy@hotosm.org].
+
+=== Assignment #1 ===
+
+==== Objective ====
+* Understand the structure
+
+==== Work ====
+* Start from [http://learnosm.org/en/ LearnOSM website].
+* Navigate the website
+
+==== Deliverables ====
+# Deliverable: contact
+#* How many ways did you find to contact or exchange with the LearnOSM team?
+# Deliverable: analysis
+#* Provide a diagram or organised lists to present the structure of guides, sections, pages.
+
+=== Assignment #2 ===
+
+==== Objective ====
+Review the current state and gather the ideas.
+
+==== Work ====
+Read the issues, threads, documents referenced in the notes of the project
+* https://github.com/hotosm/learnosm/issues/110
+* https://github.com/hotosm/learnosm/issues/322
+* https://github.com/hotosm/learnosm/issues/138
+* https://github.com/hotosm/learnosm/issues/310#issuecomment-72128768
+* https://github.com/hotosm/learnosm/issues/316
+
+==== Deliverables ====
+
+# Deliverable: analysis
+#* For each reference, provide a very short summary to underline the important content, relevant to the scope of the current project
+#* Extra: find other references!
+# Deliverable: synthesis
+#* Using your summary from the first deliverable as a starting point, propose your own classification of the outstanding issues, constraints and problems. Choose any criteria you like for instance by topic, priority, requirements.
