@@ -4,7 +4,7 @@ The task below is part of the contribution that candidates applying for a projec
 
 ## Getting Started
 
-To being with, I would recommend familiarising yourselves with the [Export Tool] (http://tasks.hotosm.org/) and the general requirements of the [Outreachy internship] (https://www.gnome.org/outreachy/).
+To being with, I would recommend familiarising yourselves with the [Export Tool] (http://export.hotosm.org/) and the general requirements of the [Outreachy internship] (https://www.gnome.org/outreachy/).
 
 Please keep in mind that a minimum of 40 hrs a week must be dedicated to the program, which will be carried out remotely from the 25th May until 25th August. 
 
