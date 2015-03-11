@@ -1,0 +1,66 @@
+
+
+
+This project was originally proposed and is also discussed here: [https://github.com/hotosm/HOT-Project-Ideas/issues/14 Define Guidelines and Workflow for Images in LearnOSM].
+
+== Find more information ==
+* About the internship and subject
+** [https://www.gnome.org/outreachy/ Outreachy]
+** [http://learnosm.org/en/ LearnOSM website]
+
+* About the organisation
+** OpenStreetMap - [http://wiki.openstreetmap.org/ OSM wiki] and [http://www.openstreetmap.org/ OSM website]
+** Humanitarian OpenStreetMap Team - [http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team HOT wiki] and [http://hotosm.org/ HOT website]
+** [https://github.com/hotosm/learnosm LearnOSM repository at Github]
+
+
+== How to start ==
+
+Tackle the following assignments and send your deliverables to [learnosm@hotosm.org] and [apply-outreachy@hotosm.org].
+
+=== Assignment #1 ===
+
+==== Objective ====
+* Understand the structure and process
+* Assess existing documentation
+
+==== Work ====
+* Start from [https://github.com/hotosm/learnosm LearnOSM repository at Github].
+* Find where the images are located
+* Find the syntax (more than one) in the text files (Markdown style) to include the images.
+* Find the instructions to add an image.
+* Try to contribute an actual sample (a small image). This is likely to be rather difficult and may require the installation of a Github client.
+
+==== Deliverables ====
+# Deliverable: contact
+#* How many ways did you find to contact or exchange with the LearnOSM team?
+# Deliverable: analysis
+#* Provide a diagram showing where the images go and how they get updated.
+# Deliverable: uploaded image
+#* Make a Github pull request to add an image.
+#* Report the difficulties you encountered, unclear instructions, missing documentation.
+
+
+=== Assignment #2 ===
+
+==== Objective ====
+Review the current state and gather the ideas.
+
+==== Work ====
+Read the issues, threads, documents referenced in the notes of the project
+* https://github.com/hotosm/learnosm/wiki/Images-guidelines-beta
+* https://github.com/hotosm/learnosm/issues/94
+* https://github.com/hotosm/learnosm/issues/113
+* https://github.com/hotosm/learnosm/issues/118
+* https://github.com/hotosm/learnosm/issues/20
+* https://github.com/hotosm/learnosm/issues/10#issuecomment-12787451
+* https://github.com/hotosm/learnosm/pull/95#issue-13976302
+* https://github.com/hotosm/learnosm/issues/306#issuecomment-71317600
+
+==== Deliverables ====
+
+# Deliverable: analysis
+#* For each reference, provide a very short summary to underline the important content, relevant to the scope of the current project
+#* Extra: find other references!
+# Deliverable: synthesis
+#* Using your summary from the first deliverable as a starting point, propose your own classification of the outstanding issues, constraints and problems. Choose any criteria you like for instance by topic, priority, requirements.
