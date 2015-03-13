@@ -1,4 +1,4 @@
-You only need to **do one** of these two options **not** both!
+You only need to **do one** of these two options **not** both :)
 
 ## Option 1
 
