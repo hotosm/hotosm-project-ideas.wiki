@@ -1,3 +1,5 @@
+You only need to **do one** of these two options **not** both!
+
 ## Option 1
 
 Please choose any 1 natural or man made feature in one of the area's HOT works in and create a small guide explaining how to recognize it and how to properly tag it.
