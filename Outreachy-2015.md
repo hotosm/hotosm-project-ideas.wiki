@@ -76,7 +76,7 @@ If you want to participant and are interested in a particular project, please ge
 
 **Possible Mentors:** Cristiano Giovando (@cgiovando) 
  
-**Notes for Interested Students:**  before applying for this project, please provide two examples of communities or organizations that would benefit from the OpenAerialMap project. Describe what features of OAM would address specific needs in their current workflows or use case scenarios. Send your examples along with a short motivation statement of why you are interested in OAM to cristiano.giovando@hotosm.org  
+**Notes for Interested Students:**  before applying for this project, please provide two examples of communities or organizations that would benefit from the OpenAerialMap project. Describe what features of OAM would address functional needs in their current workflows or specific use case scenarios. Send your examples along with a short motivation statement of why you are interested in OAM to cristiano.giovando@hotosm.org  
 
 ### Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
 
