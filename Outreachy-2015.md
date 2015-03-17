@@ -70,13 +70,13 @@ If you want to participant and are interested in a particular project, please ge
 
 **Proposed by:** Cristiano Giovando ([link to proposal](https://github.com/hotosm/HOT-Project-Ideas/issues/3))
  
-**Summary:** OpenAerialMap is an open source platform offering a simple way to host and provide access to aerial imagery. Its purpose within HOT is to facilitate sharing of aerial imagery after a disaster for humanitarian response mapping. The goal of this project is to promote OAM to other communities of potential users outside of HOT. This will be done by creating informational material, making presentations, demonstrating use case examples, introducing the project on public fora, mailing lists and social media. The selected intern should be familiar with open source technology, mapping and aerial imaging.      
+**Summary:** OpenAerialMap (OAM) is an open source platform offering a simple way to host and provide access to aerial imagery. Its purpose within HOT is to facilitate sharing of aerial imagery after a disaster for humanitarian response mapping. The goal of this project is to promote OAM to other communities of potential users outside of HOT. This will be done by creating informational material, making presentations, demonstrating use case examples, introducing the project on public fora, mailing lists and social media. The selected intern should be familiar with open source technology, mapping and aerial imaging. More details about the OpenAerialMap project can be found at https://github.com/hotosm/OpenAerialMap  
 
 **Skills Required:** excellent writing, demonstrated ability to engage through social media, interest in drone/UAV technology, knowledge of remote sensing principles  
 
 **Possible Mentors:** Cristiano Giovando (@cgiovando) 
  
-**Notes:** More details at https://github.com/hotosm/OpenAerialMap
+**Notes for Interested Students:**  before applying for this project, please provide two examples of communities or organizations that would benefit from the OpenAerialMap project. Describe what features of OAM would address specific needs in their current workflows or use case scenarios. Send your examples along with a short motivation statement of why you are interested in OAM to cristiano.giovando@hotosm.org  
 
 ### Create 3 Short OSM/HOT Moodle Courses: Road Mapping, Waterway Mapping, Dense Urban Mapping
 
