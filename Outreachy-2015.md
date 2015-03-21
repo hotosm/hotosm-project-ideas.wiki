@@ -28,7 +28,7 @@ The main places that HOT discuss things are on our mailing list and IRC:
 - Connect to [OpenStreetMap IRC](http://irc.openstreetmap.org/) and **select #HOT from the popdown menu**.
 - Voice your interest, ask questions and read information on specific projects through the dedicated [GitHub issue] (https://github.com/hotosm/HOT-Project-Ideas/issues)
 
-As the interest from candidates is coming in, we are getting requests for how they can start to contribute to their selected projects listed below. We have now compiled a list of items that we would like the candidates to e-mail to the project mentors at apply-outreachy@hotosm.org, along with and most importantly a completed task that is to be a small contribution to the project: 
+As the interest from candidates is coming in, we are getting requests for how they can start to contribute to their selected projects listed below. We have now compiled a list of items that we would like the candidates to add to their application, along with and most importantly a completed task that is to be a small contribution to the project: 
 
 * A short paragraph explaining why you are applying and what involvement, if you have had any, in open source projects. 
 * A simple resume showing previous activities and experience. And please feel free to include work that are not necessarily open source related. 
@@ -36,6 +36,14 @@ As the interest from candidates is coming in, we are getting requests for how th
 * The completed task that was set out by the project mentor.
 
 The details of the tasks can be found on the respective GitHub project issue. Please remember that you may and are encouraged to ask for help from the project mentor while completing the task. Everyone has moments when they get stuck, and it is better to work through it together and see what can be accomplished. 
+
+# Applying
+
+Please submit your application for the project via the Outreachy website by the *24th March 2015 19:00 UTC:
+
+https://outreachy.gnome.org
+
+When submitting your application make sure you select "OpenStreetMap" from the organisation list.
 
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
