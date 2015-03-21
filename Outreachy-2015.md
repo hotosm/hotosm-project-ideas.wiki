@@ -39,7 +39,7 @@ The details of the tasks can be found on the respective GitHub project issue. Pl
 
 # Applying
 
-Please submit your application for the project via the Outreachy website by the *24th March 2015 19:00 UTC:
+Please submit your application for the project via the Outreachy website by the *24th March 2015 19:00 UTC*:
 
 https://outreachy.gnome.org
 
