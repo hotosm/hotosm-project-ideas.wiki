@@ -39,11 +39,9 @@ The details of the tasks can be found on the respective GitHub project issue. Pl
 
 # Applying
 
-Please submit your application for the project via the Outreachy website by the *24th March 2015 19:00 UTC*:
+Please submit your application for the project via the Outreachy website by the **24th March 2015 19:00 UTC**. When submitting your application make sure you select "OpenStreetMap" from the organisation list:
 
 https://outreachy.gnome.org
-
-When submitting your application make sure you select "OpenStreetMap" from the organisation list.
 
 # Selected Project Ideas 
 This page contains a list of finalized ideas that have have been selected for the current Outreachy program. Propose new ideas through the [issue page](https://github.com/hotosm/HOT-Project-Ideas/issues) tagging them with the [Outreachy2015 label](https://github.com/hotosm/HOT-Project-Ideas/labels/Outreachy2015).
