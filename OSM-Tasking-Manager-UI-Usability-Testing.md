@@ -8,7 +8,9 @@ To being with, I would recommend familiarising yourselves with the [Tasking Mana
 
 Please keep in mind that a minimum of 40 hrs a week must be dedicated to the program, which will be carried out remotely from the 25th May until 25th August. 
 
-The next step in the application process is to complete the items listed below and send them to apply-outreachy@hotosm.org:
+The next step in the application process is to complete the items listed below and add them to your application via the Outreachy website by 24th March 2015 19:00 UTC:
+
+https://outreachy.gnome.org
 
 * A short paragraph explaining why you are applying and what involvement, if you have had any, in open source projects.
 * A simple resume showing previous activities and experience. And please feel free to include work that are not necessarily open source related.
